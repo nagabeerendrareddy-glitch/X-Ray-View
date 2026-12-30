@@ -1,0 +1,92 @@
+:root {
+  /* Obsidian Cinema Palette inspired by beerendra.bnbreddy860.workers.dev */
+  --color-ink: #07070a;
+  --color-ink-2: #0e0e13;
+  --color-ink-3: #16161d;
+  --color-crimson: #06182f;
+  --color-crimson-2: #3b6ea5;
+  --color-bone: #f4f1ec;
+  --color-mist: #a7a6ad;
+  --color-smoke: #6d6c75;
+
+  /* Mapped App Canvas & Surfaces */
+  --bg-canvas: #07070a;
+  --bg-surface: #0e0e13;
+  --bg-surface-muted: #16161d;
+  --bg-surface-soft: #121218;
+  --bg-glass: linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.028));
+
+  /* Crisp Dark-Theme Ink Hierarchy */
+  --ink-primary: #f4f1ec;
+  --ink-secondary: #d4d3d8;
+  --ink-muted: #a7a6ad;
+  --ink-subtle: #6d6c75;
+
+  /* Glass Hairline Borders */
+  --border-subtle: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(255, 255, 255, 0.2);
+  --border-focus: #3b6ea5;
+
+  /* Semantic Status 1: Confirmed (Emerald from reference Data Lead hue #46e3a8) */
+  --confirmed-ink: #46e3a8;
+  --confirmed-strong: #2fd096;
+  --confirmed-bg: rgba(70, 227, 168, 0.12);
+  --confirmed-hl: rgba(70, 227, 168, 0.22);
+  --confirmed-hl-active: rgba(70, 227, 168, 0.36);
+  --confirmed-border: rgba(70, 227, 168, 0.38);
+  --confirmed-bar: #46e3a8;
+
+  /* Semantic Status 2: Unclear (Amber from reference Executive hue #ffb547) */
+  --unclear-ink: #ffb547;
+  --unclear-strong: #ffb547;
+  --unclear-bg: rgba(255, 181, 71, 0.12);
+  --unclear-hl: rgba(255, 181, 71, 0.22);
+  --unclear-hl-active: rgba(255, 181, 71, 0.38);
+  --unclear-border: rgba(255, 181, 71, 0.42);
+  --unclear-bar: #ffb547;
+
+  /* Semantic Status 3: Missing / To be confirmed (Smoke/Slate) */
+  --missing-ink: #b8b7bf;
+  --missing-strong: #7d7c86;
+  --missing-bg: rgba(255, 255, 255, 0.06);
+  --missing-border: rgba(255, 255, 255, 0.16);
+  --missing-bar: #6d6c75;
+
+  /* Provenance: Added by team (Electric Sky from reference Recruiter hue #4cc9ff) */
+  --team-ink: #4cc9ff;
+  --team-strong: #38bdf8;
+  --team-bg: rgba(76, 201, 255, 0.12);
+  --team-border: rgba(76, 201, 255, 0.36);
+  --team-bar: #4cc9ff;
+
+  /* Success copy feedback */
+  --success-bg: #46e3a8;
+  --success-ink: #07070a;
+
+  /* Typography */
+  --font-display: 'Bebas Neue', 'Oswald', Impact, sans-serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Radii */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-xl: 22px;
+  --radius-full: 9999px;
+
+  /* Cinematic Shadows & Crimson Blooms */
+  --shadow-xs: 0 2px 10px rgba(0, 0, 0, 0.38);
+  --shadow-card: 0 20px 50px -16px rgba(0, 0, 0, 0.68), 0 0 0 1px rgba(255, 255, 255, 0.04);
+  --shadow-card-hover: 0 26px 60px -14px rgba(0, 0, 0, 0.8), 0 0 42px -12px rgba(6, 24, 47, 0.32);
+  --shadow-elevated: 0 32px 80px -20px rgba(0, 0, 0, 0.9), 0 0 60px -20px rgba(6, 24, 47, 0.25);
+  --shadow-focus-accent: 0 0 0 3px rgba(59, 110, 165, 0.32);
+  --shadow-focus-teal: 0 0 0 3px rgba(59, 110, 165, 0.32);
+
+  /* Motion — Exact signature easing from reference */
+  --ease-cine: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 170ms;
+  --duration-med: 340ms;
+}
