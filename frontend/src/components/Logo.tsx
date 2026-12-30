@@ -15,13 +15,12 @@ export function Logo({ size = 24, showWordmark = true }: LogoProps) {
           display: 'block',
           flexShrink: 0,
           mixBlendMode: 'screen',
-          transform: 'translateY(-1.5px)',
         }}
       />
       {showWordmark && (
         <span
           className="brand-wordmark"
-          style={{ display: 'inline-block', lineHeight: 0.85, transform: 'translateY(1px)' }}
+          style={{ display: 'inline-flex', alignItems: 'center', height: size, lineHeight: 1, paddingTop: 2 }}
         >
           X-Ray View
         </span>

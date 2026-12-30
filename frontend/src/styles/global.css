@@ -131,8 +131,9 @@ select option {
 .stage-tab {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 7px;
-  border: none;
+  border: 1px solid transparent;
   background: transparent;
   padding: 6px 14px;
   border-radius: var(--radius-full);
@@ -199,6 +200,7 @@ select option {
 .btn-sm {
   font-size: 0.8rem;
   padding: 6px 12px;
+  min-height: 32px;
   border-radius: 8px;
 }
 
@@ -936,6 +938,10 @@ select option {
 }
 
 .filter-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 32px;
   border: 1px solid var(--border-subtle);
   background: rgba(255, 255, 255, 0.04);
   color: var(--color-mist);
@@ -1130,6 +1136,7 @@ select option {
 .add-team-input {
   flex: 1;
   min-width: 0;
+  height: 38px;
 }
 
 .add-team-controls {
@@ -1141,7 +1148,12 @@ select option {
 
 .add-team-select {
   width: 132px;
+  height: 38px;
   flex-shrink: 0;
+}
+
+.add-team-controls .btn {
+  height: 38px;
 }
 
 .add-team-hint {
@@ -1159,10 +1171,13 @@ select option {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 18px;
-  align-items: start;
+  align-items: stretch;
 }
 
 .board-col {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
   background: linear-gradient(180deg, rgba(22, 22, 29, 0.92), rgba(14, 14, 19, 0.96));
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-lg);
@@ -1658,16 +1673,19 @@ select option {
   border-top: 1px solid var(--border-subtle);
 }
 
-/* Responsive Breakpoints */
-@media (max-width: 1024px) {
+/* Responsive Breakpoints (account for 220px-252px desktop sidebar width) */
+@media (max-width: 1180px) {
   .xray-grid {
     grid-template-columns: 1fr;
     gap: 20px;
   }
   .xray-left-sticky { position: static; }
   .xray-connector-svg { display: none; }
-  .board-grid { grid-template-columns: 1fr; }
   .outputs-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 1120px) {
+  .board-grid { grid-template-columns: 1fr; }
   .pipeline-strip { grid-template-columns: repeat(2, 1fr); }
 }
 
@@ -1708,6 +1726,8 @@ select option {
   .pipeline-strip { grid-template-columns: 1fr; }
   .stage-title { font-size: 2.1rem; }
   .req-card { padding: 12px 13px; }
+  .output-card-header { flex-direction: column; align-items: flex-start; gap: 10px; }
+  .outputs-tabs-bar { gap: 10px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

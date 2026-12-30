@@ -48,7 +48,7 @@ export function TemplatesView({ onUseTemplate, onNewCustom }: TemplatesViewProps
               <span className="ws-template-excerpt-text">“{tpl.starterText}”</span>
             </div>
 
-            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8 }}>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: 10, marginTop: 'auto' }}>
               <div style={{ display: 'flex', gap: 5, flexWrap: 'wrap' }}>
                 {tpl.tags.map((t) => (
                   <span key={t} className="offset-tag">{t}</span>
@@ -58,6 +58,7 @@ export function TemplatesView({ onUseTemplate, onNewCustom }: TemplatesViewProps
                 type="button"
                 className="btn btn-teal btn-sm"
                 data-cursor="scan"
+                style={{ width: '100%' }}
                 onClick={() => onUseTemplate(tpl)}
               >
                 <span>Run X-Ray View</span>

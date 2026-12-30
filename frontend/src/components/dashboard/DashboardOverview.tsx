@@ -101,7 +101,7 @@ export function DashboardOverview({
                 type="button"
                 className="btn btn-teal"
                 data-cursor="scan"
-                style={{ borderRadius: '9999px', padding: '11px 20px' }}
+                style={{ borderRadius: '9999px', padding: '10px 20px', minHeight: 44 }}
                 onClick={() => {
                   const target = recentBriefs[0];
                   if (target) onOpenBrief(target.id);
